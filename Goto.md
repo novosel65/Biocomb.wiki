@@ -18,6 +18,6 @@ The [Biocomb Package](https://github.com/novosel65/Biocomb) allows you to downlo
 <a name="init" />
 ## 2 Initialization
 
-Assuming you have completed the [Shiny Install](./Biocomb R package) for your project.
+Assuming you have completed the [Shiny Install](Biocomb R package) for your project.
 
 [Back to top](#top)
