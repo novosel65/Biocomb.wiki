@@ -18,4 +18,6 @@ The [Biocomb Package](https://github.com/novosel65/Biocomb.git) allows you to do
 <a name="init" />
 ## 2 Initialization
 
-Assuming you have completed the [Shiny Install](./ActionScript3-Tracker-Setup) for your project, you are now ready to initialize the AS3 Tracker.
+Assuming you have completed the [Shiny Install](./Biocomb R package) for your project.
+
+[Back to top](#top)
