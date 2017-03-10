@@ -3,7 +3,7 @@ Welcome to Biocomb software tool - the collection of standard and original data 
 The proposed software tool in the R programming language includes the Biocomb R package and a Shiny application, which provides a web interface for accessing the main functions of the R package.
 
 
-[[/images/Start.png]] 
+[[/images/Natalia_fig1(Gray).jpg]] 
 
 
 ## Overview
