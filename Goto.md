@@ -11,7 +11,7 @@
 <a name="overview" />
 ## 1. Overview
 
-The [Biocomb Package](https://github.com/novosel65/Biocomb.git) allows you to download all the necessary files.
+The [Biocomb Package](https://github.com/novosel65/Biocomb) allows you to download all the necessary files.
 
 [Back to top](#top)
 
