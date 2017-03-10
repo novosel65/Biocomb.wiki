@@ -8,8 +8,9 @@ The proposed software tool in the R programming language includes the Biocomb R 
 
 ## Overview
 
-[Biocomb R package](trackers)  
-[Biocomb Shiny application](ActionScript3-Tracker)  
+[[About R package|Biocomb R package]]
+[[About Shiny|Biocomb Shiny application]]
+
 
 
 
