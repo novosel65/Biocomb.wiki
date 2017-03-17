@@ -8,7 +8,7 @@ The proposed software tool in the R programming language includes the Biocomb R 
 
 ## Overview
 
-[About R package |Biocomb R package]]  
+[[About R package |Biocomb R package]]  
 [[About Shiny|Biocomb Shiny application]]
 
 
