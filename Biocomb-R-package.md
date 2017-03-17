@@ -8,7 +8,7 @@ The Biocomb R package includes a consistent set of functions for feature ranking
 |----------------------------|---------------------------------|-------------------------------|---------------------------|
 | Introducing Snowplow - why we built it and what it does | About the open-source project, our community and how to contribute | A step-by-step guide to running Snowplow | Detailed technical documentation on Snowplow and its six sub-systems |
 
-##Try test
+## Try test
 [[Goto]]
 
 
